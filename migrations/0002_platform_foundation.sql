@@ -1,5 +1,3 @@
--- Additive platform foundation. Apply after 0001. No existing table is rebuilt.
--- These tables do not enable clinical service, payments or new privileges in the API.
 
 CREATE TABLE IF NOT EXISTS pq_user_roles (
   user_id TEXT NOT NULL REFERENCES pq_users(id),
@@ -119,7 +117,6 @@ CREATE TABLE IF NOT EXISTS pq_consents (
 );
 CREATE INDEX IF NOT EXISTS pq_consents_by_user ON pq_consents(user_id,recorded_at);
 
--- Metadata is stored here. File bytes belong in a private R2 bucket.
 CREATE UNIQUE INDEX IF NOT EXISTS pq_case_patient_pair ON pq_cases(id,patient_id);
 CREATE TABLE IF NOT EXISTS pq_files (
   id TEXT PRIMARY KEY,

@@ -54,7 +54,7 @@ Aplicar en orden, una sola base a la vez:
 
 Ambos archivos pueden ejecutarse otra vez sin borrar tablas ni datos. La segunda migración es aditiva: no renombra ni reconstruye las tablas de la demostración. El catálogo solo añade Herpes en borrador; no inventa profesionales, pacientes, exámenes, precios, textos legales ni protocolos clínicos.
 
-Desde la consola SQL de D1, ejecutar el contenido de cada archivo. Con Wrangler, utilizar la configuración del proyecto y el ID real de la base, indicando explícitamente el ambiente y `--remote` cuando se quiera escribir en Cloudflare. No reutilizar un ID de producción al configurar la rama de pruebas.
+Desde la consola SQL de D1, ejecutar el contenido de cada archivo. Los archivos SQL para copiar no deben llevar comentarios de línea `--`: si la consola aplana los saltos de línea, esos comentarios pueden ocultar toda la consulta y devolver «No SQL statements detected». El archivo 0002 se entrega sin esos comentarios. Con Wrangler, utilizar la configuración del proyecto y el ID real de la base, indicando explícitamente el ambiente y `--remote` cuando se quiera escribir en Cloudflare. No reutilizar un ID de producción al configurar la rama de pruebas.
 
 Verificación inicial en la consola:
 
