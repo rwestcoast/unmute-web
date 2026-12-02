@@ -39,3 +39,7 @@ Fotografías editoriales obtenidas de Unsplash. No son testimonios de pacientes 
 Licencia de fotografía: https://unsplash.com/license
 Tipografías DM Sans y DM Serif Display, distribuidas por Google Fonts bajo SIL Open Font License. Licencias incluidas en `LICENSES/`.
 Las páginas del Journal que mencionan la definición de salud sexual de la OMS incluyen un enlace directo a su fuente.
+
+## Flujo posterior al cuestionario (rama cuestionario-listo)
+
+Prueba Herpes desde `/tratamientos/`. Incluye 3 preguntas ficticias, cuenta de demostración, pago simulado y revisión profesional de muestra. La API para un entorno Cloudflare de pruebas está en `functions/`; requiere configurar D1, R2 y correo antes de usar cuentas persistentes. Ver [configuración e integración](docs/post-cuestionario-cloudflare.md). El servicio clínico y los cobros reales permanecen deshabilitados.

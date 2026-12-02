@@ -1,0 +1,14 @@
+{
+  // Reference only. Download the current Pages config before adopting it.
+  // Replace placeholders with actual IDs; do not rename the production project.
+  "name": "REEMPLAZAR_POR_PROYECTO_PAGES",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-02",
+  "env": {
+    "preview": {
+      "vars": { "ENVIRONMENT": "preview", "ENABLE_DEMO_PAYMENTS": "true" },
+      "d1_databases": [{ "binding": "DB", "database_name": "unmute-post-cuestionario-preview", "database_id": "REEMPLAZAR_ID_D1", "migrations_dir": "migrations" }],
+      "r2_buckets": [{ "binding": "DOCUMENTS", "bucket_name": "unmute-documentos-preview" }]
+    }
+  }
+}
