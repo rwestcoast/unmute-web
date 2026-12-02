@@ -1,119 +1,103 @@
-<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#641C31"><meta name="description" content="Prototipo de navegación con casos ficticios, sin atención clínica."><meta property="og:title" content="Cuestionario de ITS | unmute."><meta property="og:description" content="Prototipo de navegación con casos ficticios, sin atención clínica."><meta property="og:type" content="website"><title>Cuestionario de ITS | unmute.</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body><a class="skip" href="#contenido">Saltar al contenido</a><div class="announcement">HABLEMOS DE SALUD. SIN FILTROS. SIN TABÚES. <span class="announcement-star" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m32 5 7 20 20 7-20 7-7 20-7-20-20-7 20-7Z"/></svg></span></div><header class="header"><a href="/" class="logo" aria-label="unmute. inicio">unmute.</a><nav aria-label="Navegación principal" id="main-nav"><div class="nav-drop"><button class="nav-trigger" aria-expanded="false" aria-controls="health-menu">Salud y bienestar <span aria-hidden="true">⌄</span></button><div class="mega-menu" id="health-menu" hidden><div><span class="eyebrow">EMPIEZA POR TI</span><h3>¿De qué quieres<br>hablar hoy?</h3><a href="/salud/">Explorar todos los temas →</a></div><div class="mega-links"><a href="/salud/salud-sexual/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M32 51S7 37 9 22c2-15 19-14 23-3 5-11 22-12 24 3 2 15-24 29-24 29Z"/></svg><span>Salud sexual</span>↗</a><a href="/salud/salud-intima/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M32 20c-18-24-28 9-10 12-24 18 9 28 12 10 18 24 28-9 10-12 24-18-9-28-12-10Z"/><circle cx="33" cy="32" r="7"/></svg><span>Salud íntima</span>↗</a><a href="/salud/salud-reproductiva/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="13" transform="rotate(-35 32 32)"/><circle cx="32" cy="32" r="18"/></svg><span>Salud reproductiva</span>↗</a><a href="/salud/bienestar/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 3v9m0 40v9M3 32h9m40 0h9M11 11l7 7m28 28 7 7m0-42-7 7M18 46l-7 7"/></svg><span>Bienestar cotidiano</span>↗</a><a href="/salud/etapas-de-vida/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M13 51C-2 17 25 6 53 11c7 29-9 47-32 39M13 55l29-31"/></svg><span>Etapas de la vida</span>↗</a><a href="/salud/salud-en-pareja/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m32 5 7 20 20 7-20 7-7 20-7-20-20-7 20-7Z"/></svg><span>Salud en pareja</span>↗</a></div></div></div><a href="/como-funciona/">Cómo funciona</a><a href="/nosotros/">Nosotros</a><a href="/journal/">Journal</a></nav><div class="header-actions"><button class="icon-button search-open" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button><a class="help-link" href="/ayuda/">¿Te ayudamos? <span aria-hidden="true" class="arrow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><button class="icon-button mobile-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span></button></div></header><main id="contenido"><section class="container section compact" aria-labelledby="gonorrea-demo-titulo">
-  <h2 id="gonorrea-demo-titulo">Gonorrea · Recorrido de prueba en Chile</h2>
-  <p>Usa un caso ficticio. Esta simulación no solicita identificación, no carga archivos reales y no envía respuestas.</p>
-  <div id="gonorrea-demo" aria-live="polite"></div>
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#641C31"><meta name="description" content="Orientación sobre exámenes y atención de gonorrea en Chile."><meta property="og:title" content="Gonorrea | unmute."><meta property="og:description" content="Orientación sobre exámenes y atención de gonorrea en Chile."><meta property="og:type" content="website"><title>Gonorrea | unmute.</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body><a class="skip" href="#contenido">Saltar al contenido</a><div class="announcement">HABLEMOS DE SALUD. SIN FILTROS. SIN TABÚES. <span class="announcement-star" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m32 5 7 20 20 7-20 7-7 20-7-20-20-7 20-7Z"/></svg></span></div><header class="header"><a href="/" class="logo" aria-label="unmute. inicio">unmute.</a><nav aria-label="Navegación principal" id="main-nav"><div class="nav-drop"><button class="nav-trigger" aria-expanded="false" aria-controls="health-menu">Salud y bienestar <span aria-hidden="true">⌄</span></button><div class="mega-menu" id="health-menu" hidden><div><span class="eyebrow">EMPIEZA POR TI</span><h3>¿De qué quieres<br>hablar hoy?</h3><a href="/salud/">Explorar todos los temas →</a></div><div class="mega-links"><a href="/salud/salud-sexual/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M32 51S7 37 9 22c2-15 19-14 23-3 5-11 22-12 24 3 2 15-24 29-24 29Z"/></svg><span>Salud sexual</span>↗</a><a href="/salud/salud-intima/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M32 20c-18-24-28 9-10 12-24 18 9 28 12 10 18 24 28-9 10-12 24-18-9-28-12-10Z"/><circle cx="33" cy="32" r="7"/></svg><span>Salud íntima</span>↗</a><a href="/salud/salud-reproductiva/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="32" cy="32" rx="27" ry="13" transform="rotate(-35 32 32)"/><circle cx="32" cy="32" r="18"/></svg><span>Salud reproductiva</span>↗</a><a href="/salud/bienestar/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="32" cy="32" r="13"/><path d="M32 3v9m0 40v9M3 32h9m40 0h9M11 11l7 7m28 28 7 7m0-42-7 7M18 46l-7 7"/></svg><span>Bienestar cotidiano</span>↗</a><a href="/salud/etapas-de-vida/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M13 51C-2 17 25 6 53 11c7 29-9 47-32 39M13 55l29-31"/></svg><span>Etapas de la vida</span>↗</a><a href="/salud/salud-en-pareja/"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m32 5 7 20 20 7-20 7-7 20-7-20-20-7 20-7Z"/></svg><span>Salud en pareja</span>↗</a></div></div></div><a href="/como-funciona/">Cómo funciona</a><a href="/nosotros/">Nosotros</a><a href="/journal/">Journal</a></nav><div class="header-actions"><button class="icon-button search-open" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button><a class="help-link" href="/ayuda/">¿Te ayudamos? <span aria-hidden="true" class="arrow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></span></a><button class="icon-button mobile-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span></button></div></header><main id="contenido" class="gonorrea">
+<style>
+.gonorrea{background:#faf2ee;color:#341027;padding:clamp(28px,8vw,96px) 20px}
+.gonorrea-card{box-sizing:border-box;max-width:620px;margin:auto;background:#fffaf7;border:1px solid #eedbdc;border-radius:28px;padding:clamp(24px,6vw,56px)}
+.gonorrea h1{font-size:clamp(40px,8vw,68px);line-height:1;margin:14px 0 18px}
+.gonorrea h2{font-size:clamp(24px,5vw,32px);line-height:1.18;margin:24px 0 12px}
+.gonorrea .eyebrow{color:#641c31}
+.gonorrea-options{display:grid;gap:10px;margin:20px 0}
+.gonorrea-option{appearance:none;text-align:left;background:#fff;color:#341027;border:1px solid #d8bdc8;border-radius:14px;padding:14px 16px;font:inherit;font-weight:650;cursor:pointer;min-height:48px}
+.gonorrea-option:hover,.gonorrea-option:focus-visible{background:#f6e5ec;border-color:#641c31}
+.gonorrea-back{background:none;border:0;padding:8px 0;color:#641c31;text-decoration:underline;font:inherit;cursor:pointer}
+.gonorrea .button{max-width:100%;white-space:normal}
+</style>
+<section class="gonorrea-card" aria-labelledby="gonorrea-title">
+  <span class="eyebrow">SALUD SEXUAL · CHILE</span>
+  <h1 id="gonorrea-title">Gonorrea</h1>
+  <p>Encuentra el siguiente paso según tu situación.</p>
+  <div id="gonorrea-flow" aria-live="polite"></div>
+  <noscript><p>Para orientación en Chile, llama a <a href="tel:6003607777">Salud Responde al 600 360 7777</a>.</p></noscript>
 </section>
 <script>
 (() => {
-  const root = document.querySelector('#gonorrea-demo');
-  const banner = 'DEMO · Sin validez clínica';
-  let site, symptomatic;
+  const container = document.querySelector('#gonorrea-flow');
+  const outcomes = {
+    test: ['Consulta para solicitar un examen', 'En la consulta puedes explicar cuándo fue el contacto y qué zonas estuvieron expuestas. El equipo de salud definirá qué examen y muestra corresponden.'],
+    symptoms: ['Pide una evaluación clínica', 'Comenta qué síntomas tienes y desde cuándo. El equipo puede evaluar si necesitas un examen y si corresponde iniciar tratamiento.'],
+    positive: ['Consulta con tu resultado', 'Ten a mano el informe del laboratorio y cuéntale al profesional si tienes alergias o si ya tomaste antibióticos. El profesional revisará el resultado e indicará el tratamiento que corresponda.'],
+    urgent: ['Busca atención presencial de urgencia', 'Acude a un servicio de urgencia si tienes dolor testicular repentino, dolor pélvico intenso o fiebre con mal estado general.']
+  };
 
-  function show(title, paragraphs, actions) {
-    const heading = document.createElement('h3');
+  function back(action) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'gonorrea-back';
+    button.textContent = 'Volver';
+    button.addEventListener('click', action);
+    container.append(button);
+  }
+
+  function render(title, description, focus = true) {
+    const heading = document.createElement('h2');
     heading.textContent = title;
     heading.tabIndex = -1;
-    root.replaceChildren(heading);
-    for (const text of paragraphs) {
+    container.replaceChildren(heading);
+    if (description) {
       const paragraph = document.createElement('p');
-      paragraph.textContent = text;
-      root.append(paragraph);
+      paragraph.textContent = description;
+      container.append(paragraph);
     }
-    for (const [label, action] of actions) {
+    if (focus) heading.focus();
+  }
+
+  function options(choices) {
+    const group = document.createElement('div');
+    group.className = 'gonorrea-options';
+    for (const [label, action] of choices) {
       const button = document.createElement('button');
       button.type = 'button';
-      button.className = 'button primary';
-      button.style.margin = '8px 8px 0 0';
+      button.className = 'gonorrea-option';
       button.textContent = label;
       button.addEventListener('click', () => action());
-      root.append(button);
+      group.append(button);
     }
-    if (document.activeElement !== document.body) heading.focus();
+    container.append(group);
   }
 
-  function start() {
-    site = undefined;
-    symptomatic = false;
-    show('¿En qué etapa está el caso?', [], [
-      ['Empezar con solicitud de examen', () => symptoms()],
-      ['Ya tiene un resultado positivo', () => anatomy(review)],
-      ['Simular una señal de alarma', urgent]
+  function start(focus = true) {
+    render('¿Qué necesitas hoy?', '', focus);
+    options([
+      ['Quiero hacerme un examen', () => checkUrgency('test')],
+      ['Tengo síntomas o un contacto con gonorrea', () => checkUrgency('symptoms')],
+      ['Ya tengo un resultado positivo', () => checkUrgency('positive')]
     ]);
   }
 
-  function urgent() {
-    show('Evaluación presencial urgente', [
-      'Caso ficticio con dolor testicular repentino, dolor pélvico intenso o fiebre con mal estado general. El recorrido digital se detiene para priorizar la evaluación presencial.'
-    ], [['Volver al inicio', start]]);
-  }
-
-  function symptoms() {
-    show('¿Hay síntomas en el caso ficticio?', [], [
-      ['Sí, hay molestias sin señales de alarma', () => { symptomatic = true; anatomy(order); }],
-      ['No hay síntomas', () => anatomy(order)],
-      ['Hay señales de alarma', urgent]
+  function checkUrgency(reason) {
+    render('¿Tienes alguna señal de alarma?', 'Dolor testicular repentino, dolor pélvico intenso o fiebre con mal estado general.');
+    options([
+      ['Sí, tengo alguna', () => finish('urgent', reason)],
+      ['No, ninguna', () => finish(reason, reason)]
     ]);
+    back(start);
   }
 
-  function anatomy(next) {
-    show('¿Qué sitio se evaluará en este caso ficticio?', [
-      'Selecciona un sitio para la simulación. En una atención real, el profesional puede indicar muestras de varios sitios según la exposición.'
-    ], ['Genital', 'Rectal', 'Faríngeo'].map(value => [
-      value, () => { site = value; next(); }
-    ]).concat([['Volver al inicio', start]]));
+  function finish(outcome, reason) {
+    render(...outcomes[outcome]);
+    const link = document.createElement('a');
+    link.className = 'button primary';
+    link.href = 'tel:6003607777';
+    link.textContent = 'Llamar a Salud Responde';
+    const note = document.createElement('p');
+    note.textContent = '600 360 7777 · Orientación del MINSAL las 24 horas.';
+    const actions = document.createElement('div');
+    actions.className = 'gonorrea-options';
+    actions.append(link, note);
+    container.append(actions);
+    back(() => checkUrgency(reason));
   }
 
-  function order() {
-    const tests = symptomatic
-      ? 'Prueba molecular (NAAT) para Neisseria gonorrhoeae y cultivo gonocócico del sitio indicado.'
-      : 'Prueba molecular (NAAT) para Neisseria gonorrhoeae. Confirmar muestra y técnica con el laboratorio.';
-    show('Orden de examen simulada', [banner, 'Caso ficticio. Sitio: ' + site + '.', tests], [
-      ['Simular resultado positivo', review],
-      ['Simular resultado negativo', negative],
-      ['Volver al inicio', start]
-    ]);
-  }
-
-  function negative() {
-    show('Resultado negativo · revisión simulada', [
-      banner,
-      'El profesional revisa el sitio, la fecha de exposición, la muestra y la evolución de los síntomas para decidir si hace falta reevaluar el caso.'
-    ], [['Volver al inicio', start]]);
-  }
-
-  function review() {
-    show('Resultado positivo · revisión médica simulada', [
-      banner, 'Neisseria gonorrhoeae detectada. Sitio del informe: ' + site + '.',
-      'La revisión incluye el informe, síntomas, embarazo cuando corresponda, alergias, tratamientos previos y necesidad de evaluación presencial.'
-    ], [
-      ['Simular aprobación médica', prescription],
-      ['Antecedentes incompletos', () => show('Pendiente de revisión médica', [
-        banner, 'El profesional debe completar los antecedentes antes de emitir un documento.'
-      ], [['Volver a la revisión', review], ['Volver al inicio', start]])],
-      ['Volver al inicio', start]
-    ]);
-  }
-
-  function prescription() {
-    show('Receta simulada', [
-      banner, 'Caso ficticio con resultado positivo revisado.',
-      'Medicamento de ejemplo: ceftriaxona. La dosis y la pauta se completan en la atención real tras la revisión y firma del profesional.',
-      'El equipo registra seguimiento, evaluación de contactos y notificación según la normativa chilena aplicable.'
-    ], [['Volver al inicio', start]]);
-  }
-
-  start();
+  start(false);
 })();
 </script>
-<section class="page-hero container">
-  <span class="eyebrow">SALUD SEXUAL · ITS</span>
-  <h1>Cuestionario de <em>ITS.</em></h1>
-  <p class="lead">Prueba el recorrido con un caso ficticio. Puedes explorar un chequeo, síntomas, una exposición reciente o un resultado positivo.</p>
-  <p>Usa respuestas inventadas. El formulario no solicita datos de contacto y no envía las respuestas.</p>
-</section>
-<section class="container section compact" aria-label="Preguntas del cuestionario">
-  <div id="cuestionario-its"></div>
-  <noscript>Activa JavaScript para abrir el cuestionario.</noscript>
-</section>
-<script>(()=>{const qs=[["reason","¿En qué podemos ayudarte?",["Chequeo de rutina","Nueva pareja","Exposición reciente","Tengo síntomas","Examen positivo","Contacto con ITS"]],["urgent","¿Hay alguna de estas situaciones en el caso ficticio?",["Ninguna","Dolor pélvico intenso o sangrado abundante","Dolor testicular repentino","Fiebre con dolor pélvico","Posible exposición a VIH en las últimas 72 horas","Relación no consentida","No se sabe"]],["adult","¿La persona ficticia tiene 18 años o más?",["Sí","No"]],["timing","¿Cuándo fue el último contacto sexual relevante?",["Menos de 72 horas","3 a 5 días","6 a 14 días","15 a 45 días","Más de 45 días","No se sabe"]],["recent","¿Hubo posibilidad de exposición a VIH o embarazo?",["Sí","No","No se sabe"],"recent"],["symptoms","¿Qué molestias tiene la persona del caso?",["Flujo o secreción genital","Picazón o mal olor","Ardor al orinar","Úlceras o ampollas","Dolor o secreción anal","Otras","Ninguna","No se sabe"],"symptoms",true],["onset","¿Hace cuánto comenzaron las molestias?",["Menos de 48 horas","2 a 7 días","Más de una semana","No se sabe"],"symptoms"],["agent","¿Qué infección fue identificada?",["Clamidia","Gonorrea","Sífilis","Tricomoniasis","Herpes","VIH","Hepatitis B o C","Otra","No se sabe"],"agent"],["treatment","¿Se ha recibido tratamiento desde el diagnóstico o contacto?",["Sí","No","No se sabe"],"agent"],["sites","¿Qué zonas estuvieron expuestas?",["Genital","Rectal","Faríngea","No se sabe"],null,true],["barrier","¿Se utilizó preservativo o barrera durante toda la relación?",["Sí","No","Se rompió o salió","No se sabe"]],["partners","¿Cuántas parejas sexuales hubo en los últimos 12 meses?",["0","1","2 a 4","5 o más","No se sabe"]],["pregnancy","¿Existe posibilidad de embarazo?",["Sí","No","No aplica","No se sabe"]],["previous","¿Hay antecedentes de ITS?",["Sí","No","No se sabe"]],["screening","¿Cuándo fue el último chequeo de ITS?",["Menos de 3 meses","3 a 12 meses","Más de un año","Nunca","No se sabe"]],["prep","¿Usa o ha usado recientemente PrEP o PEP?",["PrEP","PEP","Ambas","Ninguna","No se sabe"]],["vaccine","¿Tiene vacunación contra hepatitis B?",["Completa","Incompleta","No","No se sabe"]],["meds","¿Hay alergias, medicamentos o enfermedades relevantes?",["Sí","No","No se sabe"]]];const root=document.getElementById('cuestionario-its');let a={},i=0,started=false;const applicable=q=>!q[3]||(q[3]==='recent'&&['Menos de 72 horas','3 a 5 días','No se sabe'].includes(a.timing))||(q[3]==='symptoms'&&a.reason==='Tengo síntomas')||(q[3]==='agent'&&['Examen positivo','Contacto con ITS'].includes(a.reason));const active=()=>qs.filter(applicable);function el(tag,t){const x=document.createElement(tag);if(t)x.textContent=t;return x}function btn(t,fn,primary=true){const b=el('button',t);b.type='button';b.className='button '+(primary?'primary':'');b.style.margin='12px 8px 0 0';b.addEventListener('click',fn);root.append(b);return b}function reset(){a={};i=0;started=false;draw()}function draw(){root.replaceChildren();const h=el('h2');h.tabIndex=-1;root.append(h);if(!started){h.textContent='¿Por dónde quieres empezar?';root.append(el('p','Explora cómo será el cuestionario de Unmute. Usa exclusivamente un caso inventado; no es una consulta médica.'));btn('Empezar cuestionario',()=>{started=true;draw()});return}const list=active();const alert=(a.urgent&&a.urgent!=='Ninguna')||(a.recent&&a.recent!=='No');if(alert||a.adult==='No'){h.textContent=alert?'Tu salud es lo primero.':'Circuito especial de atención';root.append(el('p',alert?'Este caso requiere revisión oportuna fuera del flujo habitual. Si es una situación real con dolor intenso, sangrado abundante o posible exposición a VIH en las últimas 72 horas, busca atención urgente sin esperar.':'Este prototipo está diseñado para mayores de 18 años. Busca orientación profesional.'));btn('Reiniciar demostración',reset);h.focus();return}if(i>=list.length){h.textContent='Resumen del caso ficticio';const dl=el('dl');for(const q of list){if(a[q[0]]){dl.append(el('dt',q[1]),el('dd',Array.isArray(a[q[0]])?a[q[0]].join(', '):a[q[0]]))}}root.append(dl,el('p','En la futura versión clínica, un profesional revisará la información. No se ha enviado ningún dato, emitido una orden ni realizado un diagnóstico.'));btn('Atrás',()=>{i--;draw()},false);btn('Borrar respuestas y reiniciar',reset);h.focus();return}const q=list[i],id=q[0],multi=q[4];const p=el('progress');p.max=list.length;p.value=i+1;p.style.width='100%';p.setAttribute('aria-label','Avance');root.prepend(el('p','Pregunta '+(i+1)+' de '+list.length),p);h.textContent=q[1];const field=el('fieldset');field.style.border='0';field.style.padding='0';field.append(el('legend',multi?'Selecciona las opciones que correspondan':'Selecciona una opción'));for(const opt of q[2]){const l=el('label');l.style.cssText='display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #641C31;border-radius:12px;padding:14px;margin:8px 0;cursor:pointer;color:#641C31';const input=el('input');input.type=multi?'checkbox':'radio';input.name=id;input.checked=multi?(a[id]||[]).includes(opt):a[id]===opt;input.addEventListener('change',()=>{if(multi){let v=new Set(a[id]||[]);if(input.checked){if(['Ninguna','No se sabe'].includes(opt))v.clear();else{v.delete('Ninguna');v.delete('No se sabe')}v.add(opt)}else v.delete(opt);a[id]=[...v];for(const r of field.querySelectorAll('input'))r.checked=a[id].includes(r.dataset.option)}else a[id]=opt;next.disabled=!valid()});input.dataset.option=opt;l.append(input,el('span',opt));field.append(l)}root.append(field);function valid(){return multi?!!a[id]?.length:!!a[id]}if(i>0)btn('Atrás',()=>{i--;draw()},false);const next=btn('Continuar',()=>{i++;draw()});next.disabled=!valid();btn('Borrar y salir',reset,false);h.focus()}draw()})();</script>
 </main><footer><div class="footer-top container"><div><a href="/" class="logo footer-logo">unmute.</a><p>La salud no se calla.</p><span class="footer-note">Un espacio para todas tus preguntas.<br>Y todas tus versiones.</span></div><div><h3>Tu bienestar</h3><a href="/salud/salud-sexual/">Salud sexual</a><a href="/salud/salud-intima/">Salud íntima</a><a href="/salud/salud-reproductiva/">Salud reproductiva</a><a href="/salud/bienestar/">Bienestar cotidiano</a></div><div><h3>Conócenos</h3><a href="/nosotros/">Nuestra historia</a><a href="/como-funciona/">Cómo funciona</a><a href="/nuestro-enfoque/">Nuestro enfoque</a><a href="/journal/">Journal</a></div><div><h3>Estamos para orientarte</h3><a href="/ayuda/">Centro de ayuda</a><a href="/contacto/">Contacto</a><a href="/ayuda/#preguntas">Preguntas frecuentes</a><button class="text-button cookies-open">Preferencias de cookies</button></div></div><div class="footer-bottom container"><div class="legal-links"><span>© 2026 unmute.</span><a href="/privacidad/">Privacidad</a><a href="/terminos/">Términos de uso</a><a href="/accesibilidad/">Accesibilidad</a></div><p>Contenido informativo. El sitio está en preparación y aún no ofrece consultas, tests ni venta de productos. No reemplaza una evaluación profesional ni ofrece atención de urgencias.</p><p class="photo-credit">Fotografía editorial: Unsplash. Las personas retratadas no representan pacientes ni profesionales de unmute.</p></div></footer><dialog id="search-dialog" class="search-dialog"><form method="dialog"><button class="close-dialog" aria-label="Cerrar búsqueda">×</button></form><span class="eyebrow">ENCUENTRA TU TEMA</span><h2>¿Qué tienes en mente?</h2><label class="search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="site-search" type="search" placeholder="Busca salud sexual, bienestar…" aria-label="Buscar páginas" autocomplete="off"></label><div id="search-results" aria-live="polite"></div></dialog><dialog id="cookie-dialog"><form method="dialog"><button class="close-dialog" aria-label="Cerrar preferencias">×</button></form><span class="eyebrow">TÚ DECIDES</span><h2>Tu privacidad importa.</h2><p>Este sitio utiliza almacenamiento local para recordar tus preferencias. No incorpora publicidad ni analítica de terceros.</p><div class="preference-row"><div><strong>Preferencias esenciales</strong><p>Recuerdan tu elección en este navegador.</p></div><span>Siempre activas</span></div><button id="save-preferences" class="button primary">Guardar preferencias <span aria-hidden="true" class="arrow-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></span></button><a class="dialog-link" href="/privacidad/">Leer sobre privacidad →</a></dialog><button class="floating-help" aria-label="Abrir centro de ayuda" onclick="location.href='/ayuda/'"><span aria-hidden="true">?</span></button></body></html>
