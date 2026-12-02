@@ -37,7 +37,7 @@ Crear recursos distintos para pruebas, sin reutilizar bases o buckets de producc
 
 - D1 `unmute-post-cuestionario-preview`, binding `DB`.
 - Bucket R2 privado `unmute-documentos-preview`, binding `DOCUMENTS`. No habilitar dominio público ni r2.dev.
-- Ejecutar `migrations/0001_post_questionnaire.sql` en D1 (consola SQL o Wrangler).
+- Ejecutar en orden `migrations/0001_post_questionnaire.sql` y `migrations/0002_platform_foundation.sql` en D1 (consola SQL o Wrangler). Ver [estructura completa de datos](estructura-datos-unmute.md).
 - En el entorno **Preview** del proyecto, configurar los bindings y estas variables:
 
 | Variable | Tipo | Valor / propósito |

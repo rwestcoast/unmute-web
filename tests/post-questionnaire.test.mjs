@@ -7,7 +7,7 @@ import { questionnaire, validateSubmission, makeDemoPdf } from '../modules/post-
 
 function database() {
   const db=new DatabaseSync(':memory:');
-  db.exec(fs.readFileSync(new URL('../migrations/0001_post_questionnaire.sql',import.meta.url),'utf8'));
+  for (const name of ['0001_post_questionnaire.sql','0002_platform_foundation.sql']) db.exec(fs.readFileSync(new URL('../migrations/'+name,import.meta.url),'utf8'));
   let barrier = null;
   function statement(query,params=[]){return {
     bind(...values){return statement(query,values);},
