@@ -16,3 +16,5 @@ $('#save-preferences').addEventListener('click',()=>{try{localStorage.setItem('u
 $$('[data-filter]').forEach(button=>button.addEventListener('click',()=>{$$('[data-filter]').forEach(b=>{const selected=b===button;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))});$$('[data-tag]').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.tag!==button.dataset.filter})}));
 $('#faq-search')?.addEventListener('input',e=>{const q=normalize(e.target.value);let visible=0;$$('.faq-list details').forEach(d=>{d.hidden=!normalize(d.textContent).includes(q);if(!d.hidden)visible++});$('#faq-empty').hidden=visible>0});
 const path=location.pathname;$$('nav>a').forEach(a=>{if(path.startsWith(a.getAttribute('href')))a.setAttribute('aria-current','page')});
+
+;(()=>{const nav=document.getElementById('main-nav');if(!nav||nav.querySelector('a[href="/its/"]'))return;const link=document.createElement('a');link.href='/its/';link.textContent='ITS';const target=nav.querySelector('a[href="/como-funciona/"]');if(target)target.before(link);else nav.append(link);})();
