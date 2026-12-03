@@ -1,0 +1,10 @@
+{
+  // Sitio estático de unmute. publicado en Cloudflare Workers.
+  // Cloudflare publica el contenido de dist/ en cada cambio que llega a main.
+  "name": "unmute-web",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
