@@ -319,7 +319,7 @@ function start(k){S={k,a:{},i:0,hist:[],urg:null,stage:'q',stop:false};S.i=F().a
 function top(){
   const t=$('#top');
   if(view==='form'&&S.stage!=='done')t.innerHTML=`<a class="logo" href="#tratamientos">unmute<span>.</span></a><span class="sp"></span><span class="chip">${F().t}</span>`;
-  else t.innerHTML=`<a class="logo" href="#tratamientos">unmute<span>.</span></a><span class="sp"></span><a class="toplink" href="#revision">Revisión clínica</a>`;
+  else t.innerHTML=`<a class="logo" href="/">unmute<span>.</span></a><span class="sp"></span><a class="toplink" href="/">Volver al sitio</a><a class="toplink" href="#revision">Revisión clínica</a>`;
 }
 
 function home(){
