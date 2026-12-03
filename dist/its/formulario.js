@@ -318,8 +318,8 @@ function start(k){S={k,a:{},i:0,hist:[],urg:null,stage:'q',stop:false};S.i=F().a
 
 function top(){
   const t=$('#top');
-  if(view==='form'&&S.stage!=='done')t.innerHTML=`<a class="logo" href="/">unmute<span>.</span></a><span class="sp"></span><span class="chip">${F().t}</span>`;
-  else t.innerHTML=`<a class="logo" href="/">unmute<span>.</span></a><span class="sp"></span><a class="toplink" href="#revision">Revisión clínica</a>`;
+  if(view==='form'&&S.stage!=='done')t.innerHTML=`<a class="logo" href="#tratamientos">unmute<span>.</span></a><span class="sp"></span><span class="chip">${F().t}</span>`;
+  else t.innerHTML=`<a class="logo" href="#tratamientos">unmute<span>.</span></a><span class="sp"></span><a class="toplink" href="#revision">Revisión clínica</a>`;
 }
 
 function home(){
@@ -357,7 +357,7 @@ function question(){
   return `<div class="col"><button class="back" id="back">‹ Atrás</button>
   <div class="prog">${SECS.map((s,n)=>`<div class="${n===q.sec?'on':''}" style="--w:${secPos[n]}%">${s}</div>`).join('')}</div>
   <div class="step"><h2 class="q">${q.q}</h2>${q.help?`<p class="help">${q.help}</p>`:''}${body}<div class="err" id="err" role="alert"></div></div>
-  ${q.type==='one'?'':`<div class="foot"><button class="btn pri wide" id="next">${last?'Ir al resumen':'Continuar'}</button></div>`}</div>`;
+  <div class="foot"><button class="btn pri wide" id="next">${last?'Ir al resumen':'Continuar'}</button></div></div>`;
 }
 
 function dxOf(){
@@ -459,7 +459,7 @@ function done(){
   <h3>Receta y exámenes</h3><p class="small">Borradores según las respuestas: revisar, ajustar y emitir con firma en el sistema de receta electrónica.</p>${docs()}
   <h3>Resumen</h3><pre class="sum" id="sum">${esc(summary())}</pre>
   <button class="btn sec" id="copy">Copiar resumen</button></details>
-  <div class="foot"><a class="btn sec wide" href="/">Volver al inicio</a></div></div>`;
+  <div class="foot"><a class="btn sec wide" href="#tratamientos">Volver al inicio</a></div></div>`;
 }
 
 function urgent(){
@@ -493,8 +493,8 @@ function render(){
   const q=cur();app.innerHTML=question();
   app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
     const x=b.dataset.v;
-    if(q.type==='one'){S.a[q.id]=x;app.querySelectorAll('.opt').forEach(y=>{const on=y===b;y.classList.toggle('on',on);y.setAttribute('aria-pressed',on)});setTimeout(next,240);return}
-    let arr=[...(S.a[q.id]||[])];const excl=['no','ning','nd'];
+    if(q.type==='one'){S.a[q.id]=x;app.querySelectorAll('.opt').forEach(y=>{const on=y===b;y.classList.toggle('on',on);y.setAttribute('aria-pressed',on)});$('#err').textContent='';return}
+    let arr=[...(S.a[q.id]||[])];const excl=['no','ning','nd','ns'];
     if(arr.includes(x))arr=arr.filter(y=>y!==x);else if(excl.includes(x))arr=[x];else arr=arr.filter(y=>!excl.includes(y)).concat(x);
     S.a[q.id]=arr;app.querySelectorAll('.opt').forEach(y=>{const on=arr.includes(y.dataset.v);y.classList.toggle('on',on);y.setAttribute('aria-pressed',on)});$('#err').textContent='';
   });
@@ -505,7 +505,7 @@ function collect(q){
   const err=m=>{$('#err').textContent=m;return false};
   if(q.type==='one')return S.a[q.id]?true:err('Elige una opción para seguir.');
   if(q.type==='many')return (S.a[q.id]||[]).length?true:err('Marca al menos una opción.');
-  if(q.type==='num'){const n=parseInt($('#in').value,10);if(isNaN(n)||n<q.min||n>q.max)return err('Escribe una edad válida.');S.a[q.id]=n;return true}
+  if(q.type==='num'){const n=Number($('#in').value);if(!Number.isInteger(n)||n<q.min||n>q.max)return err('Escribe una edad válida.');S.a[q.id]=n;return true}
   if(q.type==='text'){const t=$('#in').value.trim();if(!t&&!q.opt)return err('Cuéntanos un poco para seguir.');S.a[q.id]=t;return true}
   const r={};q.fields.forEach(f=>r[f.id]=$('#f_'+f.id).value.trim());r.ok=$('#f_ok').checked;
   S.a[q.id]=r;
@@ -518,6 +518,9 @@ function collect(q){
 function next(){
   if(view!=='form'||S.stage!=='q'||S.urg)return;
   const q=cur();if(!collect(q))return;
+  for(const step of F().all){
+    if(!vis(step))delete S.a[step.id];
+  }
   const u=flagsOf(q,S.a).filter(x=>x[0]===3).map(x=>x[1]);
   if(u.length){S.urg=u;render();scrollTo(0,0);return}
   const all=F().all;let j=S.i+1;while(j<all.length&&!vis(all[j]))j++;
@@ -526,12 +529,12 @@ function next(){
 }
 function back(){
   const q=cur();if(['fields','text','num'].includes(q.type)){try{collect(q)}catch(e){}}
-  if(!S.hist.length){location.href='/';return}
-  S.i=S.hist.pop();render();
+  if(!S.hist.length){location.hash='tratamientos';return}
+  S.i=S.hist.pop();render();scrollTo(0,0);
 }
 function route(){
-  const h=location.hash.slice(1) || 'its';
-  if(FORMS[h]){if(S.k!==h||view!=='form')start(h);else render()}
+  const h=location.hash.slice(1) || (/^\/(its|cuestionario-its)\/?$/.test(location.pathname) ? 'its' : 'tratamientos');
+  if(Object.hasOwn(FORMS,h)){if(S.k!==h||view!=='form')start(h);else render()}
   else{view=h==='revision'?'rev':'home';render()}
   scrollTo(0,0);
 }
