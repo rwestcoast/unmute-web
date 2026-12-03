@@ -52,11 +52,12 @@ pages['accesibilidad']={title:'Accesibilidad',description:'Opciones de accesibil
 
 pages['test']={title:'Tratamientos',description:'Elige tu cuestionario.'};
 pages['its']={title:'Cuestionario de ITS',description:'Demostración con datos ficticios.'};
+pages['cuestionario-its']={title:'Cuestionario de ITS',description:'Demostración con datos ficticios.'};
 pages['demo/its']={"title":"Chequeo ITS","description":"Acceso a la sección ITS.","body":"<section class=\"container section\"><h1>Chequeo ITS</h1><p>El cuestionario está ahora en la pestaña ITS.</p><a class=\"button primary\" href=\"/its/\">Ir al cuestionario ITS ↗</a></section>"};
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 for(const [path,p] of Object.entries(pages)){
 const dir=path?`${out}/${path}`:out;fs.mkdirSync(dir,{recursive:true});
-if(path==='its'||path==='test'){
+if(path==='its'||path==='test'||path==='cuestionario-its'){
   fs.copyFileSync('its.html', `${dir}/index.html`);
   continue;
 }
